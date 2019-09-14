@@ -1,4 +1,4 @@
-# Zation End User License Agreement 
+
 While Zation source code is publicly available, the Zation server **is not free**.  
 All other repositories of the ZationServer organization that contain an MIT license   
 are free to use with the conditions of the MIT license.
