@@ -54,6 +54,26 @@ Also, I understand that a project first needs to be built in a protected environ
 Therefore, installing and using Zation on a Development Machine is free for as long as you need.   
 This includes permanent usage of Zation in an intranet.
 
+## Restrictions
+
+### Legal Restrictions
+You may only use Zation in a manner that complies with any and all applicable laws in the jurisdictions in which You use Zation.  
+Please respect all applicable restrictions concerning privacy and intellectual property rights.
+
+### Making Copies
+You may make copies of Zation in any machine readable form solely for back-up purposes,  
+provided that you reproduce Zation in its original form and with all proprietary notices on the back-up copy.
+
+You may not reproduce Zation or its Source Code, in whole or in part, for any other purpose.
+
+### Modification of the Source Code
+You may alter, modify or extend the Source Code for Your own use. You may also commission a third party to perform those modifications for You.
+
+However You may not:
+
+alter or circumvent the licensing features, including (but not limited to) the license validation and payment prompts or
+resell, redistribute or transfer the modified or derivative version.
+
 ## No Warranty
 
 ZATION IS OFFERED ON AN "AS-IS" BASIS AND NO WARRANTY, EITHER EXPRESSED OR IMPLIED, IS GIVEN. WE EXPRESSLY DISCLAIM ALL WARRANTIES OF ANY KIND, WHETHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. YOU ASSUME ALL RISK ASSOCIATED WITH THE QUALITY, PERFORMANCE, INSTALLATION AND USE OF ZATION INCLUDING, BUT NOT LIMITED TO, THE RISKS OF PROGRAM ERRORS, DAMAGE TO EQUIPMENT, LOSS OF DATA OR SOFTWARE PROGRAMS, OR UNAVAILABILITY OR INTERRUPTION OF OPERATIONS. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USE OF ZATION AND ASSUME ALL RISKS ASSOCIATED WITH ITS USE.
