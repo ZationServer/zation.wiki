@@ -81,7 +81,7 @@ You are not allowed to sell, assign, license, disclose, distribute, or otherwise
 You may also not:
 
 extract parts of the Source Code for use in other programs or projects or
-remove or alter any proprietary notices on Zation.
+remove or alter any proprietary notices on Zation.   
 We also reserve the right to determine whether Your use of Zation qualifies under this Agreement.
 
 ## No Warranty
