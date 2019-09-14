@@ -3,7 +3,7 @@ While Zation source code is publicly available, the Zation server **is not free*
 All other repositories of the ZationServer organization that contain an MIT license   
 are free to use with the conditions of the MIT license.
 
-To use the Zation server on a public server or with more than 8 components, you need to purchase a license. 
+To use the Zation server on a public server or with more than ten components, you need to purchase a license. 
  
 This End User License Agreement (the "Agreement") is fundamental to the relationship between you and me.  
 Therefore we recommend reading this Agreement carefully before you download, install, or use the Zation server.  
@@ -23,18 +23,18 @@ Before we get started with the conditions of the Agreement, let's define the ter
 
 * A "Development Machine" is a computer that is used to work on a project (like a desktop PC, notebook or tablet). It can also be a server that is only accessible by a restricted number of users (like in an intranet).
 
-* A "Public Server" is a server that does not qualify as Development Machine and is not an Extension Demo.
+* A "Public Server" is a server that does not qualify as Development Machine.
 
 Every time you see one of these capitalized terms in the following text, it has the meaning that has been explained above.
 
 ## Usage for a Public Server
 
 Using one instance of the Zation server on a Public Server requires a paid license.  
-If you want to use more than eight components, it also requires a paid license.  
+If you want to use more than ten components, it also requires a paid license.  
 
 As Zation is software and software is intangible, we don't sell it as such.   
 Instead, this Agreement grants a license for each purchase to install and use a   
-single instance of the Zation server on a public server and to use more than eight components.   
+single instance of the Zation server on a public server and to use more than ten components.   
 Additional Zation licenses must be purchased in order to install and use more   
 Zation server instances on a public server.  
 The license is non-exclusive (meaning that You are not the only one who We will issue a license)  
@@ -45,7 +45,7 @@ We reserve the right to charge an upgrade fee for Upgrade releases.
 
 ## Free licenses
 
-Zation server can be used for free in the following cases:   
+Zation server can be used for free in the following case:   
 
 ### Usage on a Development Machine
 I believe that it should be possible to test and evaluate software before having to purchase a license.   
@@ -53,4 +53,25 @@ I believe that it should be possible to test and evaluate software before having
 Also, I understand that a project first needs to be built in a protected environment before it can be published.  
 Therefore, installing and using Zation on a Development Machine is free for as long as you need.   
 This includes permanent usage of Zation in an intranet.
+
+## No Warranty
+
+ZATION IS OFFERED ON AN "AS-IS" BASIS AND NO WARRANTY, EITHER EXPRESSED OR IMPLIED, IS GIVEN. WE EXPRESSLY DISCLAIM ALL WARRANTIES OF ANY KIND, WHETHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. YOU ASSUME ALL RISK ASSOCIATED WITH THE QUALITY, PERFORMANCE, INSTALLATION AND USE OF ZATION INCLUDING, BUT NOT LIMITED TO, THE RISKS OF PROGRAM ERRORS, DAMAGE TO EQUIPMENT, LOSS OF DATA OR SOFTWARE PROGRAMS, OR UNAVAILABILITY OR INTERRUPTION OF OPERATIONS. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USE OF ZATION AND ASSUME ALL RISKS ASSOCIATED WITH ITS USE.
+
+## Term, Termination and Modification
+
+I may modify Zation and this Agreement with notice to You either via email or by publishing content on the ZationServer GitHub organization or on the zation website https://zation.de, including but not limited to changing the functionality or appearance of Zation. Any such modification will become binding on You unless You terminate this Agreement.
+
+## Indemnification
+
+By accepting the Agreement, you agree to indemnify and otherwise hold harmless I from any direct, indirect, incidental, special, consequential or exemplary damages arising out of, relating to, or resulting from your use of Zation or any other matter relating to Zation. This paragraph also applies to you if you are not the licensee (e.g. if you use Zation while someone else is the licensee).
+
+## Limitation of Liability
+
+YOU EXPRESSLY UNDERSTAND AND AGREE THAT WE SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA OR OTHER INTANGIBLE LOSSES (EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES). SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF THE LIMITATION OR EXCLUSION OF LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES. ACCORDINGLY, SOME OF THE ABOVE LIMITATIONS MAY NOT APPLY TO YOU. IN NO EVENT WILL OUR TOTAL CUMULATIVE DAMAGES EXCEED THE FEES YOU PAID TO US UNDER THIS AGREEMENT IN THE MOST RECENT TWELVE-MONTH PERIOD. THIS PARAGRAPH ALSO APPLIES TO YOU IF YOU ARE NOT THE LICENSEE (E.G. IF YOU USE ZATION WHILE SOMEONE ELSE IS THE LICENSEE).
+
+## All Rights Reserved
+
+I own all rights, title and interest to Zation (including all intellectual property rights)   
+and reserve all rights to Zation that are not expressly granted in this Agreement.
 
