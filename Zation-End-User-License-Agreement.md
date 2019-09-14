@@ -74,6 +74,16 @@ However You may not:
 alter or circumvent the licensing features, including (but not limited to) the license validation and payment prompts or
 resell, redistribute or transfer the modified or derivative version.
 
+### Your Relationship to Third Parties
+You are not allowed to sell, assign, license, disclose, distribute, or otherwise transfer or make available Zation or its Source Code, in whole or in part, in any form to any third parties.
+
+### Other Restrictions
+You may also not:
+
+extract parts of the Source Code for use in other programs or projects or
+remove or alter any proprietary notices on Zation.
+We also reserve the right to determine whether Your use of Zation qualifies under this Agreement.
+
 ## No Warranty
 
 ZATION IS OFFERED ON AN "AS-IS" BASIS AND NO WARRANTY, EITHER EXPRESSED OR IMPLIED, IS GIVEN. WE EXPRESSLY DISCLAIM ALL WARRANTIES OF ANY KIND, WHETHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. YOU ASSUME ALL RISK ASSOCIATED WITH THE QUALITY, PERFORMANCE, INSTALLATION AND USE OF ZATION INCLUDING, BUT NOT LIMITED TO, THE RISKS OF PROGRAM ERRORS, DAMAGE TO EQUIPMENT, LOSS OF DATA OR SOFTWARE PROGRAMS, OR UNAVAILABILITY OR INTERRUPTION OF OPERATIONS. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USE OF ZATION AND ASSUME ALL RISKS ASSOCIATED WITH ITS USE.
