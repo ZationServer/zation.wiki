@@ -25,22 +25,26 @@ Before we get started with the conditions of the Agreement, let's define the ter
 
 * A "Public Server" is a server that does not qualify as Development Machine.
 
+* A "Cluster" more Zation server instances connected with state and broker servers.
+
 Every time you see one of these capitalized terms in the following text, it has the meaning that has been explained above.
 
 ## Usage for a Public Server
 
-Using one instance of the Zation server on a Public Server requires a paid license.  
+Using Zation server on a Public Server requires a paid license.   
 
 As Zation is software and software is intangible, we don't sell it as such.   
-Instead, this Agreement grants a license for each purchase to install and use a   
-single instance of the Zation server on a public server.   
-Additional Zation licenses must be purchased in order to install and use more   
-Zation server instances on a public server.  
+Instead, this Agreement grants a standard (non-cluster) license for each purchase to install and use a single instance of the Zation server on a public server.   
+Additional Zation licenses must be purchased in order to install and use more Zation server instances on public servers.   
+An exception is a cluster license.   
+This license allows you to use the same license for a specific or unlimited amount of Zation servers instances on public servers, but all of these instances must be in the same cluster.   
+One cluster license can only be used in a single cluster, but you can use more cluster licenses in the same cluster.   
+But the maximal instance amount for each license may not be exceeded.   
 The license is non-exclusive (meaning that You are not the only one who We will issue a license)  
-and generally non-transferable (meaning that the one who purchases the license is the licensee).
+and generally non-transferable (meaning that the one who purchases the license is the licensee).   
 
 A license is valid for all Updates of the same major Zation release.   
-We reserve the right to charge an upgrade fee for Upgrade releases.
+We reserve the right to charge an upgrade fee for Upgrade releases.  
 
 ## Free licenses
 
