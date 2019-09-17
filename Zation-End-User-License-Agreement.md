@@ -3,7 +3,7 @@ While Zation source code is publicly available, the Zation server **is not free*
 All other repositories of the ZationServer organization that contain an MIT license   
 are free to use with the conditions of the MIT license.
 
-To use the Zation server on a public server or with more than ten components, you need to purchase a license. 
+To use the Zation server on a public server, you need to purchase a license. 
  
 This End User License Agreement (the "Agreement") is fundamental to the relationship between you and me.  
 Therefore we recommend reading this Agreement carefully before you download, install, or use the Zation server.  
@@ -30,11 +30,10 @@ Every time you see one of these capitalized terms in the following text, it has 
 ## Usage for a Public Server
 
 Using one instance of the Zation server on a Public Server requires a paid license.  
-If you want to use more than ten components, it also requires a paid license.  
 
 As Zation is software and software is intangible, we don't sell it as such.   
 Instead, this Agreement grants a license for each purchase to install and use a   
-single instance of the Zation server on a public server and to use more than ten components.   
+single instance of the Zation server on a public server.   
 Additional Zation licenses must be purchased in order to install and use more   
 Zation server instances on a public server.  
 The license is non-exclusive (meaning that You are not the only one who We will issue a license)  
