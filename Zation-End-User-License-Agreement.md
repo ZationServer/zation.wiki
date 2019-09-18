@@ -1,13 +1,13 @@
 
-While Zation source code is publicly available, the Zation server **is not free**.  
-All other repositories of the ZationServer organization that contain an MIT license   
-are free to use with the conditions of the MIT license.
+While Zation source code is publicly available, Zation **is not free**.  
+Except for the repositories of the ZationServer organization that contain an MIT license.   
+These repositories are free to use with the conditions of the MIT license.   
 
-To use the Zation server on a public server, you need to purchase a license. 
+To use Zation on a public server or for commercial usage, you need to purchase a license.  
  
 This End User License Agreement (the "Agreement") is fundamental to the relationship between you and me.  
-Therefore we recommend reading this Agreement carefully before you download, install, or use the Zation server.  
-If you do not agree to this Agreement, please do not download, install, or use the Zation server.   
+Therefore we recommend reading this Agreement carefully before you download, install, or use Zation.  
+If you do not agree to this Agreement, please do not download, install, or use Zation.   
 Installation or use of Zation signifies that you have read, understood, and agreed to be bound by this Agreement.
 ## Definitions
 
@@ -29,17 +29,19 @@ Before we get started with the conditions of the Agreement, let's define the ter
 
 Every time you see one of these capitalized terms in the following text, it has the meaning that has been explained above.
 
-## Usage for a Public Server
+## Commercial Usage or on a Public Server
 
-Using Zation server on a Public Server requires a paid license.   
+Using Zation server instances on a Public Server or for commercial usage requires a paid license.   
 
 As Zation is software and software is intangible, we don't sell it as such.   
-Instead, this Agreement grants a standard (non-cluster) license for each purchase to install and use a single instance of the Zation server on a public server.   
-Additional Zation licenses must be purchased in order to install and use more Zation server instances on public servers.   
+Instead, this Agreement grants a standard (non-cluster) license for each purchase to install and use a single instance of the Zation server on a public server and for commercial usage.   
+Additional Zation licenses must be purchased in order to install and use more Zation server instances on public servers or for commercial usage.   
 An exception is a cluster license.   
-This license allows you to use the same license for a specific or unlimited amount of Zation servers instances on public servers, but all of these instances must be in the same cluster.   
+This license allows you to use the same license for a specific or unlimited amount of Zation servers instances on public servers and for commercial usage, but all of these instances must be in the same cluster.   
 One cluster license can only be used in a single cluster, but you can use more cluster licenses in the same cluster.   
 But the maximal instance amount for each license may not be exceeded.   
+To build the cluster (with licensed server instances), you allowed to use the state and broker servers on public servers and for commercial usage.   
+
 The license is non-exclusive (meaning that You are not the only one who We will issue a license)  
 and generally non-transferable (meaning that the one who purchases the license is the licensee).   
 
@@ -50,11 +52,12 @@ We reserve the right to charge an upgrade fee for Upgrade releases.
 
 Zation server can be used for free in the following case:   
 
-### Usage on a Development Machine
+### Usage on a Development Machine (with non-commercial usage)
 I believe that it should be possible to test and evaluate software before having to purchase a license.   
 
-Also, I understand that a project first needs to be built in a protected environment before it can be published.  
-Therefore, installing and using Zation on a Development Machine is free for as long as you need.   
+Also, I understand that a project first needs to be built in a protected environment before it can be published.    
+Therefore, installing and using Zation server, broker, and state instances on Development Machines for  
+non-commercial usage is free for as long as you need.   
 This includes permanent usage of Zation in an intranet.
 
 ## Restrictions
