@@ -41,7 +41,8 @@ One multi or cluster license grants to use a specific amount of Zation servers i
 But in case of a cluster license, all server instances must be in the same cluster.   
 One cluster license can only be used in a single cluster, but you can use more cluster licenses in the same cluster.    
 The maximal instance amount for each license may not be exceeded.    
-In the configuration of each Zation server instance, the license must be set.    
+In the configuration of each Zation server instance, the license must be set.   
+ 
 To build the cluster (with licensed server instances), you allowed to use the state and broker servers on public servers and for commercial usage.   
 
 The license is non-exclusive (meaning that You are not the only one who We will issue a license)  
