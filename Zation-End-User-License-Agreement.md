@@ -34,12 +34,13 @@ Every time you see one of these capitalized terms in the following text, it has 
 Using Zation server instances on a Public Server or for commercial usage requires a paid license.   
 
 As Zation is software and software is intangible, we don't sell it as such.   
-Instead, this Agreement grants a standard (non-cluster) license for each purchase to install and use a single instance of the Zation server on a public server and for commercial usage.   
-Additional Zation licenses must be purchased in order to install and use more Zation server instances on public servers or for commercial usage.   
-An exception is a cluster license.   
-This license allows you to use the same license for a specific or unlimited amount of Zation servers instances on public servers and for commercial usage, but all of these instances must be in the same cluster.   
-One cluster license can only be used in a single cluster, but you can use more cluster licenses in the same cluster.   
-But the maximal instance amount for each license may not be exceeded.   
+Instead, this Agreement grants a standard single license for each purchase to use a single instance of the Zation server on a public server and for commercial usage.   
+Additional Zation single licenses must be purchased in order to use more Zation server instances on public servers or for commercial usage.   
+An exception is a cluster or multi license.  
+One multi or cluster license grants to use a specific amount of Zation servers instances on public servers or for commercial usage.   
+But when using a cluster license, all server instances must be in the same cluster.   
+One cluster license can only be used in a single cluster, but you can use more cluster licenses in the same cluster.    
+But the maximal instance amount for each license may not be exceeded.    
 To build the cluster (with licensed server instances), you allowed to use the state and broker servers on public servers and for commercial usage.   
 
 The license is non-exclusive (meaning that You are not the only one who We will issue a license)  
