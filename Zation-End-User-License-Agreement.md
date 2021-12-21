@@ -15,7 +15,7 @@ Before we get started with the conditions of the Agreement, let's define the ter
 
 * When we refer to "You", we mean the licensee. Before purchasing Zation, that's the individual or company that has downloaded and/or installed Zation. 
 
-* The "Source Code" is defined as the contents of all files that are provided with Zation and that make Zation work. This includes (but is not limited to) all Typescript, C++, HTML, CSS files as well as all related image and other media files.
+* The "Source Code" is defined as the contents of all files that are provided with Zation and that make Zation work. This includes (but is not limited to) all Javascript, Typescript, C++, HTML, CSS files as well as all related image and other media files.
 
 * An "Update" is defined as a Zation release which adds smaller new features, minor functionality enhancements or bug fixes. This class of release is identified by the change of the revision to the right of the first decimal point, e.g., 3.1 to 3.2 or 3.X.1 to 3.X.2.
 
