@@ -1,4 +1,3 @@
-
 While portions of the Zation source code is publicly available, Zation **is not free**.  
 Except for the repositories of the ZationServer organization that contain an MIT license.   
 These repositories are free to use with the conditions of the MIT license.   
@@ -61,6 +60,11 @@ Also, I understand that a project first needs to be built in a protected environ
 Therefore, installing and using Zation server, broker, and state instances on Development Machines for  
 non-commercial usage is free for as long as you need.   
 This includes permanent usage of Zation in an intranet.
+
+## Ziron
+
+Zation includes the WebSocket framework Ziron as a base.  
+You may use Ziron for Zation in the same scope, terms and conditions that are described in this License Agreement of Zation.
 
 ## Restrictions
 
