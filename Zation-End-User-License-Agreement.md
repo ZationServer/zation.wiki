@@ -15,7 +15,7 @@ Before we get started with the conditions of the Agreement, let's define the ter
 
 * When we refer to "You", we mean the licensee. Before purchasing Zation, that's the individual or company that has downloaded and/or installed Zation. 
 
-* The "Source Code" is defined as the contents of all files that are provided with Zation and that make Zation work. This includes (but is not limited to) all Javascript, Typescript, C++, HTML, CSS files as well as all related image and other media files.
+* The "Source Code" is defined as the contents of all files that make Zation work. This includes (but is not limited to) all Javascript, Typescript, C++, HTML, and CSS files, as well as all related images and other media files.
 
 * An "Update" is defined as a Zation release which adds smaller new features, minor functionality enhancements or bug fixes. This class of release is identified by the change of the revision to the right of the first decimal point, e.g., 3.1 to 3.2 or 3.X.1 to 3.X.2.
 
@@ -25,7 +25,7 @@ Before we get started with the conditions of the Agreement, let's define the ter
 
 * A "Public Server" is a server that does not qualify as Development Machine.
 
-* A "Cluster" more Zation server instances connected with state and broker servers.
+* A "Cluster" is a group with at least two Zation server instances that are connected together. Usually, this is realized with one state and at least one broker server.
 
 Every time you see one of these capitalized terms in the following text, it has the meaning that has been explained above.
 
@@ -75,7 +75,7 @@ provided that you reproduce Zation in its original form and with all proprietary
 You may not reproduce Zation or its Source Code, in whole or in part, for any other purpose.
 
 ### Modification of the Source Code
-You may alter, modify or extend the Source Code for Your own use. You may also commission a third party to perform those modifications for You.
+You may alter, modify or extend the available Source Code for Your own use.
 
 However You may not:
 
@@ -98,7 +98,7 @@ ZATION IS OFFERED ON AN "AS-IS" BASIS AND NO WARRANTY, EITHER EXPRESSED OR IMPLI
 
 ## Term, Termination and Modification
 
-I may modify Zation and this Agreement with notice to You either via email or by publishing content on the ZationServer GitHub organization or on the zation website https://zation.de, including but not limited to changing the functionality or appearance of Zation. Any such modification will become binding on You unless You terminate this Agreement.
+I, as the owner of Zation, may modify Zation and this Agreement with notice to You either via email or by publishing content on the ZationServer GitHub organization or on the zation website https://zation.de, including but not limited to changing the functionality or appearance of Zation. Any such modification will become binding on You unless You terminate this Agreement.
 
 ## Indemnification
 
